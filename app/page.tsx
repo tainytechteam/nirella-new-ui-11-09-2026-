@@ -6,22 +6,45 @@ const brands = ["VEROXA", "FROSTELLA", "WEERAA", "HERLOC", "style icon"];
 
 const services = [
   {
-    icon: "01",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+        <path d="M2 17l10 5 10-5" />
+        <path d="M2 12l10 5 10-5" />
+      </svg>
+    ),
     title: "Brand Identity & Visual Systems",
     body: "Logos, brand systems, guidelines and visual languages that build strong, consistent identities.",
   },
   {
-    icon: "02",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+        <line x1="8" y1="21" x2="16" y2="21" />
+        <line x1="12" y1="17" x2="12" y2="21" />
+      </svg>
+    ),
     title: "Web Design & Digital Experiences",
     body: "Modern, responsive websites designed for clarity, engagement and meaningful results.",
   },
   {
-    icon: "03",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+        <line x1="9" y1="9" x2="15" y2="9" />
+        <line x1="9" y1="13" x2="15" y2="13" />
+        <line x1="9" y1="17" x2="11" y2="17" />
+      </svg>
+    ),
     title: "UI/UX Design & Product Design",
     body: "User-centred designs for web apps, dashboards and digital products.",
   },
   {
-    icon: "04",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+      </svg>
+    ),
     title: "Consultancy & Brand Strategy",
     body: "Clarity-first strategy sessions to position your brand and drive meaningful growth.",
   },
@@ -64,9 +87,11 @@ const projects = [
 export default function Home() {
   return (
     <main className={styles.page}>
+
+      {/* ── HERO ───────────────────────────────────────────── */}
       <section className={styles.hero}>
         <div className={styles.heroCopy}>
-          <p className={styles.eyebrow}>Brand Identity & Visual Consultancy</p>
+          <p className={styles.eyebrow}>Brand Identity &amp; Visual Consultancy</p>
           <h1>
             We Build Brands
             <br />
@@ -100,6 +125,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── TRUSTED BY ─────────────────────────────────────── */}
       <section className={styles.trusted}>
         <p>Trusted by ambitious brands</p>
         <div>
@@ -109,6 +135,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── DARK SERVICES ──────────────────────────────────── */}
       <section className={styles.darkServices}>
         <div className={styles.darkIntro}>
           <div>
@@ -131,7 +158,9 @@ export default function Home() {
         <div className={styles.serviceGrid}>
           {services.map((service) => (
             <article className={styles.serviceCard} key={service.title}>
-              <span>{service.icon}</span>
+              <div className={styles.serviceIconWrap}>
+                {service.icon}
+              </div>
               <h3>{service.title}</h3>
               <p>{service.body}</p>
               <Link href="/services">
@@ -142,6 +171,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── APPROACH ───────────────────────────────────────── */}
       <section className={styles.approach} id="about">
         <div className={styles.approachCopy}>
           <p className={styles.eyebrow}>Our Approach</p>
@@ -164,9 +194,9 @@ export default function Home() {
               <li key={item}>{item}</li>
             ))}
           </ul>
-          <a className={styles.primaryButton} href="#process">
+          <Link className={styles.primaryButton} href="/process">
             Our Process <span>&rarr;</span>
-          </a>
+          </Link>
         </div>
 
         <div className={styles.approachImage}>
@@ -179,6 +209,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── FEATURED WORK ──────────────────────────────────── */}
       <section className={styles.work} id="work">
         <div className={styles.sectionTop}>
           <div>
@@ -189,9 +220,9 @@ export default function Home() {
               <em>Speak</em> for Themselves.
             </h2>
           </div>
-          <a className={styles.textButton} href="#work">
+          <Link className={styles.textButton} href="/work">
             View All Projects <span>&rarr;</span>
-          </a>
+          </Link>
         </div>
 
         <div className={styles.projectGrid}>
@@ -231,6 +262,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── CTA ────────────────────────────────────────────── */}
       <section className={styles.cta} id="contact">
         <h2>
           Ready to Build a
