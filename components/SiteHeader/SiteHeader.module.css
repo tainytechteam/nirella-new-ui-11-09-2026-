@@ -1,0 +1,135 @@
+.header {
+  position: relative;
+  z-index: 10;
+  background: transparent;
+}
+
+.inner {
+  width: min(1220px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 230px 1fr auto;
+  align-items: center;
+  gap: 34px;
+  padding: 30px 0 18px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  width: 178px;
+}
+
+.logoLong {
+  width: 178px;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.logoShort {
+  display: none;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(28px, 3.6vw, 54px);
+  color: #141216;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.nav a {
+  position: relative;
+  padding: 10px 0;
+  transition: color 160ms ease;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 22px;
+  height: 2px;
+  border-radius: 10px;
+  background: transparent;
+  transform: translateX(-50%);
+}
+
+.nav a:hover,
+.nav .active {
+  color: #8b001f;
+}
+
+.nav .active::after {
+  background: #8b001f;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 52px;
+  min-width: 220px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: #8b001f;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 900;
+  box-shadow: 0 18px 44px rgba(139, 0, 31, 0.18);
+  transition:
+    background 160ms ease,
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.cta:hover {
+  background: #690017;
+  box-shadow: 0 22px 54px rgba(139, 0, 31, 0.25);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 960px) {
+  .inner {
+    grid-template-columns: 1fr auto;
+  }
+
+  .nav {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .inner {
+    width: calc(100% - 30px);
+    padding-top: 22px;
+  }
+
+  .logo {
+    width: auto;
+  }
+
+  .logoLong {
+    display: none;
+  }
+
+  .logoShort {
+    display: block;
+  }
+
+  .cta {
+    min-height: 42px;
+    min-width: 158px;
+    gap: 12px;
+    padding: 0 16px;
+    font-size: 12px;
+  }
+}
