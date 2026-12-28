@@ -1,5 +1,5 @@
-import Link from "next/link";
 import type { Metadata } from "next";
+import Image from "next/image";
 import styles from "./process.module.css";
 
 export const metadata: Metadata = {
@@ -120,13 +120,20 @@ export default function ProcessPage() {
             the right strategy and deliver systems that build strong, consistent
             brands.
           </p>
-          <a className={styles.primaryButton} href="#contact">
+          <a className={styles.primaryButton} href="/consultation">
             Book a Consultation <span>&rarr;</span>
           </a>
         </div>
 
-        {/* Placeholder — user will add photo */}
-        <div className={styles.heroImageSlot} aria-label="Hero image — to be added" />
+        <div className={styles.heroImageSlot}>
+          <Image
+            src="/images/process-hero.png"
+            alt="Nirela Designs notebook, pen and coffee on a bright studio desk"
+            fill
+            priority
+            sizes="(max-width: 1100px) 100vw, 58vw"
+          />
+        </div>
       </section>
 
       {/* ── 6-STEP PROCESS ──────────────────────────────────────────── */}
@@ -234,7 +241,7 @@ export default function ProcessPage() {
           <br />
           Let&apos;s create something meaningful together.
         </h2>
-        <a className={styles.ctaButton} href="mailto:hello@nireladesigns.com">
+        <a className={styles.ctaButton} href="/consultation">
           Book a Consultation <span>&rarr;</span>
         </a>
       </section>

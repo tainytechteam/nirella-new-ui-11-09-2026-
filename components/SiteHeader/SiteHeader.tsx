@@ -11,12 +11,13 @@ const navItems = [
   { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Process", href: "/process" },
-  { label: "Insights", href: "/#insights" },
+  { label: "Insights", href: "/insights" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function SiteHeader() {
   const pathname = usePathname();
-  const consultationHref = pathname === "/work" ? "#contact" : "/#contact";
+  const consultationHref = "/consultation";
 
   return (
     <header className={styles.header}>
@@ -60,7 +61,7 @@ export default function SiteHeader() {
         </nav>
 
         <Link className={styles.cta} href={consultationHref}>
-          Book a Consultation <span>&rarr;</span>
+          Book a Consultation
         </Link>
       </div>
     </header>

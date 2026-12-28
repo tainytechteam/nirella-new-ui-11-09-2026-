@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import styles from "./about.module.css";
 
@@ -198,7 +199,7 @@ export default function AboutPage() {
             clarity, remain consistent, and create long-term value.
           </p>
           <div className={styles.actions}>
-            <a className={styles.primaryBtn} href="#contact">
+            <a className={styles.primaryBtn} href="/consultation">
               Book a Consultation <span>&rarr;</span>
             </a>
             <Link className={styles.ghostBtn} href="/#work">
@@ -207,9 +208,16 @@ export default function AboutPage() {
           </div>
         </div>
 
-        {/* Image placeholder — user will add photo later */}
-        <div className={styles.heroVisual} aria-label="Hero image placeholder">
-          <div className={styles.heroImageSlot} />
+        <div className={styles.heroVisual}>
+          <div className={styles.heroImageSlot}>
+            <Image
+              src="/images/about-hero.png"
+              alt="Nirela Designs black and burgundy brand identity stationery"
+              fill
+              priority
+              sizes="(max-width: 1100px) 100vw, 52vw"
+            />
+          </div>
         </div>
       </section>
 
@@ -386,7 +394,7 @@ export default function AboutPage() {
           <br />
           We&apos;d love to hear about it.
         </p>
-        <a href="mailto:hello@nireladesigns.com" className={styles.ctaBtn}>
+        <a href="/consultation" className={styles.ctaBtn}>
           Book a Consultation <span>&rarr;</span>
         </a>
       </section>

@@ -38,12 +38,12 @@
 /* ── Hero ────────────────────────────────────────────────────────────── */
 .hero {
   display: grid;
-  grid-template-columns: minmax(360px, 520px) 1fr;
+  grid-template-columns: minmax(360px, 0.95fr) 1.05fr;
   align-items: center;
-  gap: 60px;
-  width: min(1280px, calc(100% - 88px));
+  gap: 32px;
+  width: min(1440px, 100%);
   margin: 0 auto;
-  padding: 56px 0 48px;
+  padding: 42px 0 0 max(44px, calc((100vw - 1280px) / 2));
 }
 
 .heroCopy h1 {
@@ -108,41 +108,24 @@
 
 .heroVisual {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
-  min-height: 440px;
+  min-height: 366px;
 }
 
 .heroImageSlot {
   position: relative;
   width: 100%;
-  max-width: 640px;
-  height: 440px;
-  border-radius: 14px;
+  max-width: 760px;
+  height: clamp(366px, 40vw, 500px);
+  border-radius: 14px 0 0 0;
   overflow: hidden;
-  background:
-    repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 18px,
-      rgba(255,255,255,0.018) 18px,
-      rgba(255,255,255,0.018) 19px
-    ),
-    #0e0c0d;
-  border: 1px solid rgba(255,255,255,0.06);
+  background: #eee5e0;
+  box-shadow: 0 28px 70px rgba(18, 18, 20, 0.12);
 }
 
-.heroImageSlot::after {
-  content: "Image Coming Soon";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: rgba(255, 255, 255, 0.18);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+.heroImageSlot > img {
+  object-fit: cover;
 }
 
 /* ── Why We Exist ────────────────────────────────────────────────────── */

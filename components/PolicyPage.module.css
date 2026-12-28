@@ -1,0 +1,24 @@
+.page { --ink:#171517; --muted:#645f63; --maroon:#8b001f; --line:#e9e3e2; width:min(1180px,calc(100% - 80px)); margin:0 auto; padding:22px 0 36px; color:var(--ink); }
+.breadcrumb { display:flex; gap:10px; color:#777176; font-size:10px; }
+.breadcrumb a:hover { color:var(--maroon); }
+.header { max-width:760px; padding:36px 0 25px; }
+.eyebrow { margin-bottom:10px; color:var(--maroon); font-size:10px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; }
+.header h1 { margin-bottom:8px; font-size:clamp(32px,4.5vw,48px); font-weight:550; letter-spacing:-.055em; line-height:1.08; }
+.updated { margin-bottom:18px; color:#827b80; font-size:10px; }
+.intro { max-width:720px; color:var(--muted); font-size:13px; line-height:1.75; }
+.sections { display:grid; gap:22px; padding:8px 0 32px; }
+.section { display:grid; grid-template-columns:38px 1fr; gap:14px; padding-bottom:19px; border-bottom:1px solid var(--line); }
+.sectionNumber { color:#a80029; font-size:11px; font-weight:800; }
+.section h2 { margin-bottom:7px; font-size:14px; font-weight:750; }
+.section p,.section li { color:var(--muted); font-size:11px; line-height:1.75; }
+.section p + p { margin-top:7px; }
+.section ul { display:grid; gap:5px; margin:8px 0 0; padding-left:18px; }
+.section li::marker { color:var(--maroon); }
+.columns { grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:42px; align-content:start; }
+.help { display:flex; align-items:center; justify-content:space-between; gap:24px; margin:4px 0 0; padding:18px 22px; border-radius:9px; background:linear-gradient(105deg,#650019,#930024); color:#fff; }
+.help > div { display:flex; align-items:center; gap:14px; }
+.helpIcon { display:grid; width:42px; height:42px; flex:0 0 42px; place-items:center; border:1px solid rgba(255,255,255,.45); border-radius:50%; font-size:17px; }
+.help h2 { margin-bottom:3px; font-size:13px; }
+.help p { color:rgba(255,255,255,.75); font-size:10px; }
+.help > a { display:inline-flex; align-items:center; gap:14px; min-height:38px; padding:0 16px; border-radius:999px; background:#fff; color:var(--maroon); font-size:10px; font-weight:800; white-space:nowrap; }
+@media(max-width:700px) { .page { width:calc(100% - 36px); } .columns { grid-template-columns:1fr; gap:0; } .header { padding-top:28px; } .help { align-items:flex-start; flex-direction:column; } }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import styles from "./SiteFooter.module.css";
 
 export default function SiteFooter() {
@@ -7,11 +8,7 @@ export default function SiteFooter() {
       <div className={styles.grid}>
         <div className={styles.brand}>
           <Link className={styles.logo} href="/" aria-label="Nirela Designs home">
-            <span className={styles.logoMark}>ND</span>
-            <span className={styles.logoText}>
-              <strong>NIRELA</strong>
-              <small>DESIGNS</small>
-            </span>
+            <Image src="/images/nirela_long.png" alt="Nirela Designs" width={250} height={100} />
           </Link>
           <p>
             We are a brand identity and visual consultancy helping businesses
@@ -36,20 +33,27 @@ export default function SiteFooter() {
           <Link href="/#about">About Us</Link>
           <Link href="/process">Process</Link>
           <Link href="/work">Work</Link>
-          <Link href="/#insights">Insights</Link>
-          <Link href="/#contact">Contact</Link>
+          <Link href="/insights">Insights</Link>
+          <Link href="/contact">Contact</Link>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <Link href="/consultation">Book a Consultation</Link>
+          <Link href="/contact">Contact Us</Link>
+          <Link href="/faq">FAQ</Link>
         </div>
         <div>
           <h3>Legal</h3>
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms & Conditions</a>
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms">Terms &amp; Conditions</Link>
+          <Link href="/cookie-policy">Cookie Policy</Link>
         </div>
         <div>
           <h3>Let&apos;s Talk</h3>
           <p>Have a project in mind? We&apos;d love to hear about it.</p>
           <a href="mailto:hello@nireladesigns.com">hello@nireladesigns.com</a>
-          <a href="tel:+94771254667">+94 77 125 4667</a>
-          <span>Matale, Sri Lanka</span>
+          <a href="tel:+94771234567">+94 77 123 4567</a>
+          <span>Batticaloa, Sri Lanka</span>
         </div>
       </div>
       <p className={styles.copyright}>

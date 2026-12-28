@@ -121,31 +121,27 @@
   transform: rotate(8deg);
 }
 
-.heroPlaceholder {
+.heroArtwork {
   position: relative;
   z-index: 1;
   width: min(100%, 720px);
-  min-height: 420px;
-  border: 1px dashed rgba(139, 0, 31, 0.2);
-  border-radius: 24px;
-  background:
-    linear-gradient(135deg, rgba(139, 0, 31, 0.05), transparent 42%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(244, 239, 236, 0.5));
-  box-shadow: 0 24px 44px rgba(27, 24, 25, 0.08);
-  transform: rotate(-1deg);
+  aspect-ratio: 1.4;
+  overflow: hidden;
+  border-radius: 12px;
+  filter: drop-shadow(0 24px 34px rgba(27, 24, 25, 0.15));
 }
 
-.heroPlaceholder::before {
-  content: "Add Work Hero Image";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: rgba(139, 0, 31, 0.42);
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+.heroArtwork > img,
+.projectImage > img {
+  object-fit: cover;
+}
+
+.projectImage > img {
+  transition: transform 350ms ease;
+}
+
+.projectCard:hover .projectImage > img {
+  transform: scale(1.035);
 }
 
 .statsBar {
@@ -240,7 +236,8 @@
 }
 
 .filters button,
-.industryFilter {
+.industryFilter,
+.servicesMenuButton {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -262,7 +259,8 @@
 }
 
 .filters button:hover,
-.industryFilter:hover {
+.industryFilter:hover,
+.servicesMenuButton:hover {
   border-color: rgba(139, 0, 31, 0.42);
   transform: translateY(-1px);
 }
@@ -272,6 +270,104 @@
   background: var(--maroon);
   color: #ffffff;
   box-shadow: 0 14px 28px rgba(139, 0, 31, 0.16);
+}
+
+.servicesMenuWrap {
+  position: relative;
+}
+
+.servicesMenuButton[aria-expanded="true"] {
+  border-color: rgba(139, 0, 31, 0.42);
+}
+
+.servicesMenuButton > span {
+  color: var(--maroon);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.servicesMenu {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  width: max-content;
+  min-width: 240px;
+  padding: 7px;
+  border: 1px solid rgba(54, 47, 49, 0.12);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 18px 42px rgba(35, 30, 31, 0.14);
+}
+
+.servicesMenu a {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 11px 12px;
+  border-radius: 7px;
+  color: #201d21;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.servicesMenu a:hover {
+  background: rgba(139, 0, 31, 0.06);
+  color: var(--maroon);
+}
+
+.servicesMenu a span {
+  color: var(--maroon);
+}
+
+.industryMenuWrap { position: relative; }
+.industriesMenu {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  width: max-content;
+  min-width: 190px;
+  padding: 7px;
+  border: 1px solid rgba(54, 47, 49, 0.12);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 18px 42px rgba(35, 30, 31, 0.14);
+}
+.industriesMenu button {
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: transparent;
+  color: #201d21;
+  text-align: left;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+}
+.industriesMenu button:hover,
+.industriesMenu .selectedIndustry { background: rgba(139, 0, 31, 0.06); color: var(--maroon); }
+
+.resultsCount {
+  margin: -14px 0 18px;
+  color: #716b70;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.emptyState {
+  padding: 40px 24px;
+  border: 1px dashed rgba(139, 0, 31, 0.22);
+  border-radius: 10px;
+  color: #625d61;
+  text-align: center;
+  font-size: 13px;
+}
+
+.emptyState a {
+  color: var(--maroon);
+  font-weight: 800;
 }
 
 .industryFilter {
@@ -305,29 +401,13 @@
 }
 
 .projectImage {
+  display: block;
   position: relative;
   aspect-ratio: 1.62;
   overflow: hidden;
   background:
     linear-gradient(135deg, rgba(139, 0, 31, 0.09), transparent 46%),
     linear-gradient(180deg, #242426, #121214);
-}
-
-.projectImage::after {
-  content: "Add Image";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  background:
-    linear-gradient(180deg, transparent 58%, rgba(0, 0, 0, 0.22)),
-    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.07), transparent 32%);
-  color: rgba(255, 255, 255, 0.38);
-  font-size: 10px;
-  font-weight: 900;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  pointer-events: none;
 }
 
 .projectInfo {
@@ -436,9 +516,8 @@
     min-height: auto;
   }
 
-  .heroPlaceholder {
+  .heroArtwork {
     width: min(100%, 560px);
-    min-height: 340px;
   }
 
   .heroVisual::after {

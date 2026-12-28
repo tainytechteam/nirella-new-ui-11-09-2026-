@@ -1,27 +1,27 @@
 .header {
   position: relative;
   z-index: 10;
-  background: transparent;
+  background: #fcfbfa;
 }
 
 .inner {
-  width: min(1220px, calc(100% - 64px));
+  width: min(1120px, calc(100% - 80px));
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 230px 1fr auto;
+  grid-template-columns: 150px 1fr auto;
   align-items: center;
-  gap: 34px;
-  padding: 30px 0 18px;
+  gap: 30px;
+  padding: 24px 0 12px;
 }
 
 .logo {
   display: inline-flex;
   align-items: center;
-  width: 178px;
+  width: 112px;
 }
 
 .logoLong {
-  width: 178px;
+  width: 112px;
   height: auto;
   object-fit: contain;
   mix-blend-mode: multiply;
@@ -38,10 +38,10 @@
 .nav {
   display: flex;
   justify-content: center;
-  gap: clamp(28px, 3.6vw, 54px);
+  gap: clamp(20px, 2.8vw, 38px);
   color: #141216;
-  font-size: 13px;
-  font-weight: 900;
+  font-size: 12px;
+  font-weight: 600;
 }
 
 .nav a {
@@ -75,15 +75,15 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
-  min-height: 52px;
-  min-width: 220px;
-  padding: 0 28px;
+  gap: 10px;
+  min-height: 42px;
+  min-width: 178px;
+  padding: 0 20px;
   border-radius: 999px;
   background: #8b001f;
   color: #ffffff;
-  font-size: 13px;
-  font-weight: 900;
+  font-size: 12px;
+  font-weight: 700;
   box-shadow: 0 18px 44px rgba(139, 0, 31, 0.18);
   transition:
     background 160ms ease,
@@ -127,7 +127,7 @@
 
   .cta {
     min-height: 42px;
-    min-width: 158px;
+    min-width: 166px;
     gap: 12px;
     padding: 0 16px;
     font-size: 12px;

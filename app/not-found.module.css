@@ -1,0 +1,17 @@
+.page { --ink:#171517; --muted:#625d61; --maroon:#8b001f; width:min(1180px,calc(100% - 80px)); margin:0 auto; padding:20px 0 34px; color:var(--ink); }
+.content { display:grid; grid-template-columns:1fr .85fr; align-items:center; gap:45px; min-height:450px; }
+.copy { padding-left:20px; }
+.code { margin-bottom:-4px; color:var(--maroon); font-size:clamp(100px,16vw,180px); font-weight:400; letter-spacing:-.09em; line-height:.95; }
+.eyebrow { margin:12px 0 10px; font-size:10px; font-weight:900; letter-spacing:.15em; text-transform:uppercase; }
+.copy h1 { max-width:400px; margin-bottom:10px; font-size:24px; font-weight:600; letter-spacing:-.04em; }
+.copy > p:not(.code,.eyebrow) { max-width:390px; color:var(--muted); font-size:12px; line-height:1.7; }
+.homeButton { display:inline-flex; align-items:center; gap:16px; min-height:42px; margin-top:20px; padding:0 18px; border-radius:999px; background:var(--maroon); color:white; font-size:11px; font-weight:800; }
+.backLink { display:block; width:fit-content; margin-top:14px; color:var(--maroon); font-size:10px; font-weight:700; }
+.image { position:relative; width:100%; height:360px; }
+.image img { object-fit:contain; object-position:center; }
+.help { display:flex; align-items:center; gap:13px; padding:16px 20px; border-radius:8px; background:linear-gradient(105deg,#650019,#930024); color:white; }
+.help > span { display:grid; width:38px; height:38px; flex:0 0 38px; place-items:center; border:1px solid rgba(255,255,255,.5); border-radius:50%; }
+.help p { flex:1; color:rgba(255,255,255,.78); font-size:10px; line-height:1.6; }
+.help strong { color:#fff; font-size:11px; }
+.help a { display:inline-flex; align-items:center; gap:12px; padding:10px 16px; border-radius:999px; background:#fff; color:var(--maroon); font-size:10px; font-weight:800; }
+@media(max-width:700px) { .page { width:calc(100% - 36px); } .content { grid-template-columns:1fr; gap:0; min-height:0; } .copy { padding:26px 0 0; } .code { font-size:118px; } .image { height:220px; } .help { flex-wrap:wrap; } .help a { margin-left:51px; } }

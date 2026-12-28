@@ -108,7 +108,7 @@ export default function ConsultancyPage() {
             before you invest in execution.
           </p>
           <div className={styles.actions}>
-            <a className={styles.primaryBtn} href="#contact">
+            <a className={styles.primaryBtn} href="/consultation">
               Book a Consultation <span>&rarr;</span>
             </a>
             <Link className={styles.ghostBtn} href="/services#process">
@@ -295,7 +295,7 @@ export default function ConsultancyPage() {
           <br />
           before the next step forward.
         </p>
-        <a href="mailto:hello@nireladesigns.com" className={styles.ctaBtn}>
+        <a href="/consultation" className={styles.ctaBtn}>
           Book a Consultation <span>&rarr;</span>
         </a>
       </section>

@@ -25,7 +25,7 @@
 .trusted,
 .approach,
 .work {
-  width: min(1120px, calc(100% - 72px));
+  width: min(1120px, calc(100% - 80px));
   margin: 0 auto;
 }
 
@@ -94,18 +94,19 @@
 ══════════════════════════════════════════════════ */
 .hero {
   display: grid;
-  grid-template-columns: minmax(380px, 560px) 1fr;
+  grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
-  gap: 60px;
-  padding: 72px 0 40px;
+  gap: 26px;
+  min-height: 370px;
+  padding: 34px 0 22px;
 }
 
 .heroCopy h1 {
   color: var(--ink);
-  font-size: clamp(52px, 6vw, 80px);
+  font-size: clamp(38px, 4.7vw, 56px);
   font-weight: 400;
   letter-spacing: -0.065em;
-  line-height: 1.0;
+  line-height: 1.08;
   margin-bottom: 0;
 }
 
@@ -116,9 +117,9 @@
 
 .heroCopy > p:not(.eyebrow) {
   max-width: 460px;
-  margin-top: 28px;
+  margin-top: 20px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.8;
 }
@@ -128,7 +129,7 @@
   align-items: center;
   gap: 28px;
   flex-wrap: wrap;
-  margin-top: 36px;
+  margin-top: 28px;
 }
 
 .heroImage {
@@ -137,7 +138,7 @@
 }
 
 .heroImage img {
-  width: min(100%, 560px);
+  width: min(100%, 500px);
   height: auto;
   mix-blend-mode: multiply;
   filter: contrast(1.02) drop-shadow(0 28px 52px rgba(26, 22, 23, 0.13));
@@ -147,12 +148,12 @@
    TRUSTED BY
 ══════════════════════════════════════════════════ */
 .trusted {
-  padding: 32px 0 58px;
+  padding: 18px 0 46px;
   border-top: 1px solid var(--line);
 }
 
 .trusted p {
-  margin-bottom: 32px;
+  margin-bottom: 28px;
   color: #6a6770;
   font-size: 9px;
   font-weight: 900;
@@ -184,7 +185,7 @@
 ══════════════════════════════════════════════════ */
 .darkServices {
   position: relative;
-  padding: 80px max(36px, calc((100vw - 1120px) / 2)) 84px;
+  padding: 58px max(40px, calc((100vw - 1120px) / 2)) 64px;
   overflow: hidden;
   background:
     radial-gradient(circle at 14% 82%, rgba(139, 0, 31, 0.2), transparent 280px),
@@ -219,8 +220,8 @@
   display: grid;
   grid-template-columns: 1fr 0.78fr auto;
   align-items: end;
-  gap: 56px;
-  margin-bottom: 64px;
+  gap: 42px;
+  margin-bottom: 40px;
 }
 
 .darkEyebrow,
@@ -229,7 +230,7 @@
 }
 
 .darkIntro h2 {
-  font-size: clamp(42px, 4.6vw, 64px);
+  font-size: clamp(32px, 3.5vw, 42px);
   font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 1.02;
@@ -269,9 +270,9 @@
 
 .serviceCard {
   position: relative;
-  min-height: 280px;
-  padding: 30px 24px 26px;
-  border-radius: 10px;
+  min-height: 250px;
+  padding: 24px 20px 22px;
+  border-radius: 14px;
   background: rgba(255, 255, 255, 0.055);
   border: 1px solid rgba(255, 255, 255, 0.07);
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.24);
@@ -290,7 +291,7 @@
   display: grid;
   width: 48px;
   height: 48px;
-  margin-bottom: 36px;
+  margin-bottom: 26px;
   place-items: center;
   border-radius: 50%;
   background: rgba(139, 0, 31, 0.22);
@@ -307,7 +308,7 @@
 .serviceCard h3 {
   margin-bottom: 14px;
   color: #ffffff;
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
   line-height: 1.22;
   flex: 1;
@@ -315,7 +316,7 @@
 
 .serviceCard p {
   color: rgba(255, 255, 255, 0.6);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 500;
   line-height: 1.7;
 }
@@ -344,15 +345,15 @@
 ══════════════════════════════════════════════════ */
 .approach {
   display: grid;
-  grid-template-columns: 340px 1fr;
+  grid-template-columns: 0.9fr 1.1fr;
   align-items: center;
-  gap: 100px;
-  padding: 92px 0 84px;
+  gap: 72px;
+  padding: 56px 0 50px;
 }
 
 .approach h2 {
   color: var(--ink);
-  font-size: clamp(40px, 4.4vw, 60px);
+  font-size: clamp(32px, 3.5vw, 44px);
   font-weight: 400;
   letter-spacing: -0.06em;
   line-height: 1.04;
@@ -364,7 +365,7 @@
 }
 
 .approachCopy > p {
-  margin: 26px 0 20px;
+  margin: 20px 0 18px;
   color: var(--muted);
   font-size: 13px;
   font-weight: 500;
@@ -406,7 +407,7 @@
 /* Image — dark rounded card look */
 .approachImage {
   justify-self: end;
-  width: min(100%, 580px);
+  width: min(100%, 560px);
   overflow: hidden;
   border-radius: 16px;
   background: #0e0c0d;
@@ -432,7 +433,7 @@
    FEATURED WORK
 ══════════════════════════════════════════════════ */
 .work {
-  padding: 32px 0 80px;
+  padding: 24px 0 50px;
   border-top: 1px solid var(--line);
 }
 
@@ -446,7 +447,7 @@
 
 .work h2 {
   color: var(--ink);
-  font-size: clamp(34px, 4vw, 52px);
+  font-size: clamp(30px, 3.4vw, 42px);
   font-weight: 400;
   letter-spacing: -0.055em;
   line-height: 1.08;
@@ -478,7 +479,7 @@
 
 .projectVisual {
   position: relative;
-  min-height: 160px;
+  min-height: 150px;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -496,11 +497,11 @@
 .projectVisual img {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.55);
+  filter: brightness(0.78);
 }
 
 .projectVisual strong {
@@ -516,18 +517,19 @@
 
 /* Project colour themes */
 .veroxa::before {
-  background: radial-gradient(circle at 50% 22%, rgba(255,255,255,0.1), transparent 54px), #18191b;
+  background: #18191b;
 }
 
 .frostella::before {
-  background:
-    radial-gradient(circle at 43% 48%, #efe6f2 0 42px, transparent 43px),
-    radial-gradient(circle at 58% 48%, #d73563 0 42px, transparent 43px),
-    #d8b6dc;
+  background: #d8b6dc;
 }
 
 .tourism::before {
   background: linear-gradient(135deg, #315845, #183b32);
+}
+
+.projectVisual:has(img)::before {
+  background: transparent;
 }
 
 /* Meta row */
@@ -602,7 +604,7 @@
   grid-template-columns: 1fr 1fr auto;
   align-items: center;
   gap: 50px;
-  padding: 60px max(36px, calc((100vw - 1120px) / 2));
+  padding: 42px max(40px, calc((100vw - 1120px) / 2));
   overflow: hidden;
   background:
     linear-gradient(90deg, rgba(118, 0, 28, 0.98), rgba(155, 0, 37, 0.96));

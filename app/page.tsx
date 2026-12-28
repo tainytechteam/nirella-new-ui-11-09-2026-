@@ -63,24 +63,27 @@ const projects = [
     category: "Brand Identity",
     detail: "Fashion Brand",
     tone: "veroxa",
+    image: "/images/Group_B/img1.png",
   },
   {
     title: "FROSTELLA",
     category: "Brand Identity",
     detail: "Ice Cream Brand",
     tone: "frostella",
+    image: "/images/Group_B/img2.png",
   },
   {
     title: "HERLOC",
     category: "UI/UX Design",
     detail: "Finance SaaS Platform",
-    image: "/images/computernirella.png",
+    image: "/images/Group_C/img2.png",
   },
   {
     title: "Style Icon Tourism",
     category: "Brand Identity",
     detail: "Tourism Brand",
     tone: "tourism",
+    image: "/images/Group_B/img3.png",
   },
 ];
 
@@ -95,9 +98,7 @@ export default function Home() {
           <h1>
             We Build Brands
             <br />
-            That <em>Mean</em>
-            <br />
-            Business.
+            That <em>Mean</em> Business.
           </h1>
           <p>
             Nirela Designs is a brand identity and visual consultancy that helps
@@ -105,7 +106,7 @@ export default function Home() {
             and grow with purpose.
           </p>
           <div className={styles.heroActions}>
-            <a className={styles.primaryButton} href="#contact">
+            <a className={styles.primaryButton} href="/consultation">
               Book a Consultation <span>&rarr;</span>
             </a>
             <a className={styles.textButton} href="#work">
@@ -120,6 +121,7 @@ export default function Home() {
             alt="Nirela Designs brand book and business card mockup"
             width={900}
             height={900}
+            sizes="(max-width: 700px) 100vw, 52vw"
             priority
           />
         </div>
@@ -239,6 +241,7 @@ export default function Home() {
                     alt={`${project.title} project preview`}
                     width={520}
                     height={360}
+                    sizes="(max-width: 700px) 100vw, (max-width: 1000px) 50vw, 25vw"
                   />
                 ) : null}
                 <strong>{project.title}</strong>
@@ -248,7 +251,7 @@ export default function Home() {
                   <p>{project.category}</p>
                   <span>{project.detail}</span>
                 </div>
-                <a href="#contact" aria-label={`View ${project.title}`}>
+                <a href="/work" aria-label={`View ${project.title}`}>
                   &rarr;
                 </a>
               </div>
@@ -273,7 +276,7 @@ export default function Home() {
           Let&apos;s create a brand that not only looks great but drives real
           business growth.
         </p>
-        <a href="mailto:hello@nireladesigns.com">
+        <a href="/consultation">
           Book a Free Consultation <span>&rarr;</span>
         </a>
       </section>

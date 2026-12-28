@@ -7,22 +7,30 @@
 
 .grid,
 .copyright {
-  width: min(1080px, calc(100% - 64px));
+  width: min(1120px, calc(100% - 80px));
   margin: 0 auto;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: 1.4fr repeat(4, 1fr);
-  gap: 60px;
-  padding: 58px 0 42px;
+  grid-template-columns: 1.4fr repeat(5, 1fr);
+  gap: 32px;
+  padding: 48px 0 34px;
 }
 
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 13px;
+  width: 104px;
+  margin-bottom: 8px;
   color: #ffffff;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
+  filter: grayscale(1) brightness(0) invert(1);
+  object-fit: contain;
 }
 
 .logoMark {

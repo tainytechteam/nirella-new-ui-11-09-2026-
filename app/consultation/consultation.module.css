@@ -1,0 +1,34 @@
+.page { --ink:#171517; --muted:#625d61; --maroon:#8b001f; --line:#e9e3e2; color:var(--ink); background:#fbfaf9; }
+.hero { position:relative; display:flex; min-height:270px; align-items:center; overflow:hidden; background:#111112; color:white; }
+.hero > img { object-fit:cover; object-position:66% center; }
+.heroShade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(12,12,13,.99) 0%,rgba(12,12,13,.96) 38%,rgba(12,12,13,.38) 72%,rgba(12,12,13,.08) 100%); }
+.heroCopy { position:relative; z-index:1; width:min(1280px,calc(100% - 88px)); margin:0 auto; padding:40px 0; }
+.heroCopy > * { max-width:460px; }
+.eyebrow { margin-bottom:14px; color:#d31843; font-size:10px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; }
+.hero h1 { margin-bottom:14px; font-size:clamp(34px,4.5vw,48px); font-weight:500; letter-spacing:-.05em; line-height:1.12; }
+.heroCopy > p:last-child { color:rgba(255,255,255,.75); font-size:13px; line-height:1.75; }
+.bookingLayout { display:grid; grid-template-columns:minmax(245px,.75fr) minmax(0,1.65fr); gap:40px; width:min(1280px,calc(100% - 88px)); margin:0 auto; padding:22px 0 24px; align-items:start; }
+.sidebar { padding:18px 0 0; }
+.sidebar > .eyebrow { display:flex; justify-content:space-between; color:#76001c; }
+.sidebar > .eyebrow span { color:var(--maroon); font-size:16px; }
+.expectations { display:grid; gap:18px; padding:4px 0 22px; border-bottom:1px solid var(--line); }
+.expectations article { display:flex; align-items:center; gap:14px; }
+.expectIcon { display:grid; width:54px; height:54px; flex:0 0 54px; place-items:center; border-radius:50%; background:#f2eded; color:var(--maroon); font-size:21px; }
+.expectations h2,.detail h2 { margin-bottom:4px; font-size:12px; font-weight:700; }
+.expectations p,.detail p { color:var(--muted); font-size:10px; line-height:1.6; }
+.consultDetails { padding:22px 0 0; }
+.consultDetails > .eyebrow { margin-bottom:16px; color:#76001c; }
+.detail { display:flex; align-items:flex-start; gap:12px; margin-bottom:14px; }
+.detail > span { width:20px; flex:0 0 20px; color:var(--maroon); font-size:17px; text-align:center; }
+.helpCard { display:flex; gap:12px; align-items:center; margin-top:18px; padding:16px; border:1px solid #eee6e7; border-radius:8px; background:#f4eeee; }
+.helpCard > span { display:grid; width:42px; height:42px; flex:0 0 42px; place-items:center; border-radius:50%; background:#79001d; color:#fff; font-size:19px; }
+.helpCard h2 { margin-bottom:4px; font-size:11px; }
+.helpCard p { color:var(--muted); font-size:9px; line-height:1.55; }
+.confirmation { display:flex; align-items:center; gap:16px; padding:22px max(44px,calc((100vw - 1280px)/2)); background:linear-gradient(105deg,#650019,#930024); color:#fff; }
+.confirmation > span { display:grid; width:48px; height:48px; flex:0 0 48px; place-items:center; border:1px solid rgba(255,255,255,.48); border-radius:50%; font-size:20px; }
+.confirmation div { flex:1; }
+.confirmation h2 { margin-bottom:4px; font-size:15px; font-weight:600; }
+.confirmation p { color:rgba(255,255,255,.75); font-size:10px; }
+.confirmation > a { display:inline-flex; align-items:center; gap:14px; min-height:42px; padding:0 19px; border-radius:999px; background:#fff; color:var(--maroon); font-size:10px; font-weight:800; white-space:nowrap; }
+@media(max-width:900px) { .bookingLayout { grid-template-columns:1fr; gap:22px; } .sidebar { padding-top:8px; } .expectations { grid-template-columns:repeat(2,minmax(0,1fr)); } .consultDetails { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px 20px; } .consultDetails > .eyebrow { grid-column:1/-1; } }
+@media(max-width:600px) { .hero { min-height:320px; } .hero > img { opacity:.64; object-position:65% center; } .heroShade { background:linear-gradient(90deg,rgba(12,12,13,.97),rgba(12,12,13,.7)); } .heroCopy,.bookingLayout { width:calc(100% - 36px); } .heroCopy { padding:34px 0; } .hero h1 { font-size:36px; } .expectations,.consultDetails { grid-template-columns:1fr; } .consultDetails > .eyebrow { grid-column:auto; } .confirmation { align-items:flex-start; flex-wrap:wrap; padding:20px 18px; } .confirmation div { min-width:calc(100% - 70px); } .confirmation > a { margin-left:64px; } }

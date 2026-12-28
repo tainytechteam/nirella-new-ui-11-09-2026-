@@ -77,7 +77,7 @@ export default function WebDesignPage() {
             brand strategy and turn visitors into loyal customers.
           </p>
           <div className={styles.actions}>
-            <a className={styles.primaryBtn} href="#contact">
+            <a className={styles.primaryBtn} href="/consultation">
               Book a Consultation <span>&rarr;</span>
             </a>
             <Link className={styles.ghostBtn} href="/services#process">
@@ -131,6 +131,7 @@ export default function WebDesignPage() {
                 src={step.image}
                 alt={step.title}
                 fill
+                sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 220px"
                 style={{ objectFit: "contain" }}
               />
             </div>
@@ -150,6 +151,7 @@ export default function WebDesignPage() {
                   src={c.image}
                   alt={c.title}
                   fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 320px"
                   style={{ objectFit: "contain" }}
                 />
               </div>
@@ -241,7 +243,7 @@ export default function WebDesignPage() {
           <br />
           connects with your audience and drives results.
         </p>
-        <a href="mailto:hello@nireladesigns.com" className={styles.ctaBtn}>
+        <a href="/consultation" className={styles.ctaBtn}>
           Book a Consultation <span>&rarr;</span>
         </a>
       </section>

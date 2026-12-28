@@ -4,22 +4,22 @@ import styles from "./services.module.css";
 
 const principles = [
   {
-    icon: "01",
+    icon: "◎",
     title: "Strategic First",
     body: "Every design decision is backed by strategy, research and a deep understanding of your business.",
   },
   {
-    icon: "02",
+    icon: "▱",
     title: "System Driven",
     body: "We build connected systems that ensure consistency across every touchpoint.",
   },
   {
-    icon: "03",
+    icon: "♧",
     title: "Collaborative",
     body: "We work closely with you as partners to turn ideas into meaningful results.",
   },
   {
-    icon: "04",
+    icon: "∞",
     title: "Built to Last",
     body: "Our solutions are crafted to grow with your business and adapt to the future.",
   },
@@ -28,7 +28,7 @@ const principles = [
 const services = [
   {
     number: "01",
-    icon: "BI",
+    icon: "◇",
     title: "Brand Identity & Visual Systems",
     href: "/services/brand-identity",
     image: "/images/Brand Identity & Visual Systems.png",
@@ -47,7 +47,7 @@ const services = [
   },
   {
     number: "02",
-    icon: "CS",
+    icon: "♧",
     title: "Consultancy & Brand Strategy",
     href: "/services/consultancy",
     image: "/images/consultancy&brandstrategy.png",
@@ -66,7 +66,7 @@ const services = [
   },
   {
     number: "03",
-    icon: "WD",
+    icon: "▣",
     title: "Web Design & Digital Experiences",
     href: "/services/web-design",
     image: "/images/Web Design & Digital Experiences.png",
@@ -135,7 +135,7 @@ export default function ServicesPage() {
             touchpoint of your business.
           </p>
           <div className={styles.actions}>
-            <a className={styles.primaryButton} href="#contact">
+            <a className={styles.primaryButton} href="/consultation">
               Book a Consultation <span>&rarr;</span>
             </a>
             <Link className={styles.textButton} href="/#work">
@@ -189,10 +189,11 @@ export default function ServicesPage() {
                   src={service.image}
                   alt={service.imageAlt}
                   fill
+                  sizes="(max-width: 700px) 100vw, (max-width: 1120px) 50vw, 33vw"
                   style={{ objectFit: "cover" }}
                 />
               </div>
-              <span className={styles.cardIcon}>{service.icon}</span>
+              <span className={styles.cardIcon} aria-hidden="true">{service.icon}</span>
               <div className={styles.cardBody}>
                 <small>{service.number}</small>
                 <h3>{service.title}</h3>
@@ -246,7 +247,7 @@ export default function ServicesPage() {
           <br />
           We&apos;d love to hear about it.
         </p>
-        <a href="mailto:hello@nireladesigns.com">
+        <a href="/consultation">
           Book a Consultation <span>&rarr;</span>
         </a>
       </section>

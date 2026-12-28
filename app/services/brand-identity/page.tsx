@@ -86,7 +86,7 @@ export default function BrandIdentityPage() {
             everywhere.
           </p>
           <div className={styles.actions}>
-            <a className={styles.primaryBtn} href="#contact">
+            <a className={styles.primaryBtn} href="/consultation">
               Book a Consultation <span>&rarr;</span>
             </a>
             <Link className={styles.ghostBtn} href="/services#process">
@@ -241,7 +241,7 @@ export default function BrandIdentityPage() {
           <br />
           connection, and long-term growth.
         </p>
-        <a href="mailto:hello@nireladesigns.com" className={styles.ctaBtn}>
+        <a href="/consultation" className={styles.ctaBtn}>
           Book a Consultation <span>&rarr;</span>
         </a>
       </section>

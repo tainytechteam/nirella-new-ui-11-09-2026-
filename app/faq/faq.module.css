@@ -1,0 +1,38 @@
+.page { --ink:#171517; --muted:#625d61; --maroon:#8b001f; color:var(--ink); background:#fbfaf9; }
+.hero { position:relative; min-height:230px; display:flex; align-items:center; overflow:hidden; }
+.heroImage { position:absolute; inset:0 0 0 53%; }
+.heroImage img { object-fit:cover; object-position:center; }
+.hero::after { position:absolute; inset:0; content:""; background:linear-gradient(90deg,#fbfaf9 0%,#fbfaf9 45%,rgba(251,250,249,.68) 62%,rgba(251,250,249,0) 100%); }
+.heroCopy { position:relative; z-index:1; width:min(1280px,calc(100% - 88px)); margin:0 auto; padding:32px 0; }
+.heroCopy > * { max-width:480px; }
+.eyebrow { margin-bottom:11px; color:var(--maroon); font-size:10px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; }
+.hero h1 { margin-bottom:9px; font-size:clamp(34px,4.5vw,48px); font-weight:500; letter-spacing:-.05em; }
+.heroCopy > p:last-child { color:var(--muted); font-size:12px; line-height:1.7; }
+.faqLayout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:28px; width:min(1280px,calc(100% - 88px)); margin:0 auto; padding:26px 0 32px; }
+.categories { display:grid; align-content:start; gap:5px; padding:4px 10px 0 0; }
+.categories > p { margin:0 0 8px; font-size:11px; font-weight:750; }
+.categories button { padding:10px 12px; border-radius:6px; background:transparent; color:#484347; text-align:left; font:inherit; font-size:10px; font-weight:650; }
+.categories button:hover,.categories .activeCategory { background:#f1e9eb; color:var(--maroon); }
+.faqContent { min-width:0; }
+.search { display:flex; align-items:center; gap:10px; height:42px; padding:0 13px; border:1px solid #e5dfdf; border-radius:7px; background:#fff; color:var(--maroon); }
+.search input { width:100%; border:0; outline:0; background:transparent; color:var(--ink); font:inherit; font-size:11px; }
+.search input::placeholder { color:#9b9599; }
+.search > span:last-child { font-size:19px; }
+.resultCount { margin:12px 0 4px; color:#817a7f; font-size:9px; }
+.questions { border-top:1px solid #e8e2e1; }
+.question { border-bottom:1px solid #e8e2e1; }
+.question summary { display:flex; justify-content:space-between; align-items:center; gap:16px; min-height:45px; cursor:pointer; list-style:none; color:#252124; font-size:11px; font-weight:650; }
+.question summary::-webkit-details-marker { display:none; }
+.question summary span { color:var(--maroon); font-size:18px; font-weight:400; transition:transform 150ms ease; }
+.question[open] summary span { transform:rotate(45deg); }
+.question > p { max-width:760px; padding:0 26px 16px 0; color:var(--muted); font-size:11px; line-height:1.7; }
+.empty { padding:24px 0; color:var(--muted); font-size:12px; }
+.empty button { color:var(--maroon); font-weight:750; text-decoration:underline; text-underline-offset:2px; }
+.visuallyHidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.help { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:20px max(44px,calc((100vw - 1280px)/2)); background:linear-gradient(105deg,#650019,#930024); color:white; }
+.help > div { display:flex; align-items:center; gap:14px; }
+.help > div > span { display:grid; width:42px; height:42px; flex:0 0 42px; place-items:center; border:1px solid rgba(255,255,255,.45); border-radius:50%; }
+.help h2 { margin-bottom:4px; font-size:13px; }
+.help p { color:rgba(255,255,255,.75); font-size:10px; }
+.help > a { display:inline-flex; align-items:center; gap:12px; min-height:38px; padding:0 17px; border-radius:999px; background:#fff; color:var(--maroon); font-size:10px; font-weight:800; white-space:nowrap; }
+@media(max-width:700px) { .hero { min-height:210px; } .heroImage { inset:0; opacity:.2; } .hero::after { background:linear-gradient(90deg,rgba(251,250,249,.94),rgba(251,250,249,.78)); } .heroCopy,.faqLayout { width:calc(100% - 36px); } .faqLayout { grid-template-columns:1fr; gap:16px; } .categories { display:flex; overflow:auto; gap:6px; padding:0 0 5px; } .categories > p { display:none; } .categories button { flex:0 0 auto; border:1px solid #e5dfdf; } .help { align-items:flex-start; flex-direction:column; padding:20px 18px; } }
