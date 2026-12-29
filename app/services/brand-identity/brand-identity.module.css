@@ -581,6 +581,9 @@
   .componentsGrid,
   .processSteps { grid-template-columns: repeat(2, 1fr); }
   .deliverablesGrid { grid-template-columns: repeat(2, 1fr); }
+
+  .cta { padding: 30px 18px; }
+  .ctaBtn { width: 100%; min-width: 0; justify-content: center; white-space: normal; }
 }
 
 @media (max-width: 480px) {

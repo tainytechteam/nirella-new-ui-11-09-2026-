@@ -135,7 +135,30 @@
   }
 
   .grid {
-    grid-template-columns: 1fr;
-    gap: 34px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 18px;
+    padding: 38px 0 28px;
+  }
+
+  .grid > div:first-child,
+  .grid > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .grid h3 {
+    margin-bottom: 14px;
+    font-size: 11px;
+  }
+
+  .grid a,
+  .grid span {
+    overflow-wrap: anywhere;
+    font-size: 10px;
+    line-height: 1.55;
+  }
+
+  .copyright {
+    text-align: left;
+    font-size: 9px;
   }
 }

@@ -50,4 +50,6 @@
   .grid { grid-template-columns: 1fr; gap: 12px; }
   .full { grid-column: auto; }
   .submitRow { align-items: flex-start; flex-direction: column; }
+  .submit { width: 100%; }
+  .status { max-width: 100%; }
 }
