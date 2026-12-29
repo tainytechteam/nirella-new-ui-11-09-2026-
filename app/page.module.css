@@ -169,7 +169,7 @@
 }
 
 .trusted span {
-  color: rgba(26, 22, 25, 0.18);
+  color: rgba(26, 22, 25, 0.46);
   font-size: 16px;
   font-weight: 900;
   letter-spacing: 0.05em;
@@ -177,7 +177,7 @@
 }
 
 .trusted span:hover {
-  color: rgba(26, 22, 25, 0.42);
+  color: rgba(26, 22, 25, 0.72);
 }
 
 /* ══════════════════════════════════════════════════
@@ -735,6 +735,24 @@
   .serviceGrid,
   .projectGrid {
     grid-template-columns: 1fr;
+  }
+
+  .serviceCard {
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .serviceIconWrap {
+    margin-bottom: 18px;
+  }
+
+  .serviceCard h3 {
+    flex: 0 0 auto;
+    margin-bottom: 10px;
+  }
+
+  .serviceCard a {
+    margin-top: 14px;
   }
 
   .cta {

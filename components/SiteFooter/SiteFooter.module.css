@@ -124,7 +124,13 @@
 
 @media (max-width: 960px) {
   .grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 22px;
+  }
+
+  .grid > div:first-child,
+  .grid > div:last-child {
+    grid-column: 1 / -1;
   }
 }
 
